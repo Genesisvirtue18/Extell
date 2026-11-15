@@ -202,6 +202,11 @@ export const fetchChatbotLeads = async (params = {}) => {
   return data;
 };
 
+export const replyToChatbotLead = async (id, message) => {
+  const { data } = await api.post(`/api/admin/chatbot/leads/${id}/reply`, { message });
+  return data;
+};
+
 export const updateQuoteStatus = async (id, status) => {
   const { data } = await api.put(`/api/admin/quotes/${id}/status`, { status });
   return data;

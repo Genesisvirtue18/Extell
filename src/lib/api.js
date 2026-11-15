@@ -55,5 +55,16 @@ export const submitSupportTicket = (payload) => postJson('/api/support/tickets',
 export const submitQuoteRequest = (payload) => postJson('/api/quotes', payload);
 export const submitChatbotLead = (payload) =>
   requestJson('/api/chatbot/leads', { method: 'POST', body: payload, timeout: 60000 });
+export const getChatbotConversation = (conversationId, conversationToken) =>
+  requestJson(`/api/chatbot/conversations/${encodeURIComponent(conversationId)}`, {
+    headers: { 'x-conversation-token': conversationToken },
+  });
+export const submitChatbotMessage = (conversationId, conversationToken, payload) =>
+  requestJson(`/api/chatbot/conversations/${encodeURIComponent(conversationId)}/messages`, {
+    method: 'POST',
+    body: payload,
+    headers: { 'x-conversation-token': conversationToken },
+    timeout: 60000,
+  });
 export const submitWarrantyRegistration = (payload) => postJson('/api/warranty/register', payload);
 

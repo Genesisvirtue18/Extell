@@ -5271,3 +5271,22 @@ body[data-theme="light"] .product-detail-related p {
 body[data-theme="light"] .product-detail-related a {
   color: #d90429;
 }
+
+/* Keep the employee inbox in two panes on laptop-sized viewports, including
+   when browser zoom or OS scaling lowers the CSS pixel width. */
+@media (min-width: 700px) {
+  .chat-inbox-layout {
+    grid-template-columns: minmax(180px, 280px) minmax(0, 1fr) !important;
+    height: calc(100dvh - 14.5rem) !important;
+    min-height: 400px !important;
+  }
+
+  .chat-inbox-list,
+  .chat-inbox-thread {
+    display: flex !important;
+  }
+
+  .chat-inbox-back {
+    display: none !important;
+  }
+}

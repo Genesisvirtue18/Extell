@@ -13,7 +13,7 @@ import {
   Users,
   Settings,
   Handshake,
-  MessageSquareText
+  MessageCircle
 } from 'lucide-react';
 import { useAdminAuth } from '../hooks/useAdminAuth';
 
@@ -23,7 +23,7 @@ const navItems = [
   { to: '/admin/partners', label: 'Partners', icon: Handshake },
   { to: '/admin/users', label: 'Users', icon: Users },
   { to: '/admin/quotes', label: 'Quotes', icon: FileText },
-  { to: '/admin/chatbot-leads', label: 'Chatbot Leads', icon: MessageSquareText },
+  { to: '/admin/chatbot-leads', label: 'Chat inbox', icon: MessageCircle },
   { to: '/admin/tickets', label: 'Tickets', icon: LifeBuoy },
   { to: '/admin/warranties', label: 'Warranties', icon: ShieldCheck },
   { to: '/admin/ups-dashboard', label: 'UPS Dashboard', icon: Calculator },
