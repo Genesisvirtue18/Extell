@@ -32,7 +32,7 @@ const FAQS = [
   },
   {
     q: 'How do I become an ExTell Systems distributor or partner?',
-    a: 'To enroll as an ExTell partner or distributor, email sales@extellsystems.com or visit extellsystems.com/partner. ExTell has active partner programs in over 20 countries with product training and dedicated support.',
+    a: 'To enroll as an ExTell partner or distributor, email sales@extellsystems.com or visit extellsystems.com/extell-partners. ExTell has active partner programs in over 20 countries with product training and dedicated support.',
   },
 ];
 

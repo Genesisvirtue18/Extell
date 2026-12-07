@@ -33,8 +33,8 @@ export const organizationSchema = {
   logo: {
     '@type': 'ImageObject',
     '@id': `${CANONICAL_SITE_URL}/#logo`,
-    url: canonicalUrl('/assets/logowhite.jpg'),
-    contentUrl: canonicalUrl('/assets/logowhite.jpg'),
+    url: canonicalUrl('/assets/logowhite.png'),
+    contentUrl: canonicalUrl('/assets/logowhite.png'),
     width: 400,
     height: 100,
     caption: 'ExTell Systems',
@@ -347,7 +347,7 @@ export const buildProductSchema = (product, url) => {
     brand: {
       '@type': 'Brand',
       name: 'ExTell Systems',
-      logo: canonicalUrl('/assets/logowhite.jpg'),
+      logo: canonicalUrl('/assets/logowhite.png'),
     },
     manufacturer: { '@id': ORG_ID },
     seller: { '@id': ORG_ID },
@@ -500,7 +500,7 @@ export const localBusinessSchemas = [
     name: 'ExTell Systems',
     legalName: 'ExTell Systems Pvt Ltd',
     url: CANONICAL_SITE_URL,
-    logo: canonicalUrl('/assets/logowhite.jpg'),
+    logo: canonicalUrl('/assets/logowhite.png'),
     image: canonicalUrl('/assets/homebg.jpg'),
     description:
       'Enterprise UPS systems, fiber optic cables, data center infrastructure, and ICT products. Global headquarters and engineering hub.',
@@ -540,7 +540,7 @@ export const localBusinessSchemas = [
     '@id': `${CANONICAL_SITE_URL}/#localbusiness-uae`,
     name: 'ExTell Systems — UAE',
     url: CANONICAL_SITE_URL,
-    logo: canonicalUrl('/assets/logowhite.jpg'),
+    logo: canonicalUrl('/assets/logowhite.png'),
     image: canonicalUrl('/assets/homebg.jpg'),
     description:
       'ExTell Systems UAE — Regional distribution hub for enterprise UPS, fiber cables, and ICT infrastructure across the Middle East.',
@@ -576,7 +576,7 @@ export const localBusinessSchemas = [
     '@id': `${CANONICAL_SITE_URL}/#localbusiness-bahrain`,
     name: 'ExTell Systems — Bahrain',
     url: CANONICAL_SITE_URL,
-    logo: canonicalUrl('/assets/logowhite.jpg'),
+    logo: canonicalUrl('/assets/logowhite.png'),
     image: canonicalUrl('/assets/homebg.jpg'),
     description:
       'ExTell Systems Bahrain — enterprise UPS systems, fiber cables, and ICT infrastructure solutions for Bahrain and GCC markets.',
@@ -612,7 +612,7 @@ export const localBusinessSchemas = [
     '@id': `${CANONICAL_SITE_URL}/#localbusiness-us`,
     name: 'ExTell Systems — United States',
     url: CANONICAL_SITE_URL,
-    logo: canonicalUrl('/assets/logowhite.jpg'),
+    logo: canonicalUrl('/assets/logowhite.png'),
     image: canonicalUrl('/assets/homebg.jpg'),
     description:
       'ExTell Systems US — enterprise UPS systems, fiber cables, and ICT infrastructure solutions for North American customers.',

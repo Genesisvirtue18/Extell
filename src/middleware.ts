@@ -15,7 +15,7 @@ function createSecurityHeaders(request: NextRequest) {
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' data: https://fonts.gstatic.com",
     "img-src 'self' data: blob: https:",
-    "connect-src 'self' https://extell-backend.onrender.com https://api.calculator.genesisvirtue.se https://api.emailjs.com https://api.cloudinary.com https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com",
+    "connect-src 'self' https://extell-backend.onrender.com https://blog.extellsystems.com https://api.calculator.genesisvirtue.se https://api.emailjs.com https://api.cloudinary.com https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com",
     "frame-src 'self' https://www.googletagmanager.com https://www.google.com",
     "frame-ancestors 'none'",
     "object-src 'none'",

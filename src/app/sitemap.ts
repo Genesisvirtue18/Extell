@@ -156,7 +156,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     },
     {
-      url: url('/partner'),
+      url: url('/extell-partners'),
       lastModified: SITE_LAUNCH,
       changeFrequency: 'monthly',
       priority: 0.55,
@@ -178,6 +178,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: CONTENT_REFRESH,
       changeFrequency: 'monthly',
       priority: 0.5,
+    },
+    {
+      url: url('/newsletter'),
+      lastModified: CONTENT_REFRESH,
+      changeFrequency: 'weekly',
+      priority: 0.6,
     },
     // NOTE: /ups-calculator/[...slug] sub-routes are intentionally excluded —
     // they carry robots noindex and canonical → /ups-calculator.
@@ -215,7 +221,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       const param = slugify(partner.slug || partner.name);
       if (!param) return null;
       return {
-        url: url(`/partner/${param}`),
+        url: url(`/extell-partners/${param}`),
         lastModified: asLastModified(partner.updatedAt || partner.createdAt),
         changeFrequency: 'monthly' as const,
         priority: 0.55,

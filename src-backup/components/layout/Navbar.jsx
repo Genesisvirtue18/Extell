@@ -4,7 +4,7 @@ import { ChevronDown, Linkedin, Menu, Moon, Sun, X } from 'lucide-react';
 import { navLinks } from '../../data/siteData';
 import SearchBar from '../ui/SearchBar';
 import logo from '../../assets/logo.png';
-import logoWhite from '../../assets/logowhite.jpg';
+import logoWhite from '../../assets/logowhite.png';
 import { getCategories } from '../../lib/api';
 
 function Navbar({ theme = 'light', onToggleTheme }) {

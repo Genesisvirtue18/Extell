@@ -71,7 +71,7 @@ function App() {
           <Route path="/downloads" element={<DownloadsPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/careers" element={<CareersPage />} />
-          <Route path="/partner" element={<PartnerPage />} />
+          <Route path="/extell-partners" element={<PartnerPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

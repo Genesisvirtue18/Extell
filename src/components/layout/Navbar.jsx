@@ -28,7 +28,7 @@ import {
 import { getProductPath } from '../../lib/productUrl';
 
 const logo = '/assets/logo.png';
-const logoWhite = '/assets/logowhite.jpg';
+const logoWhite = '/assets/logowhite.png';
 
 function Navbar({
   theme = 'light',

@@ -72,6 +72,7 @@ export default async function RootLayout({ children }) {
           { '@type': 'ListItem', position: 4, name: 'Support', item: canonicalUrl('/support') },
           { '@type': 'ListItem', position: 5, name: 'About', item: canonicalUrl('/about') },
           { '@type': 'ListItem', position: 6, name: 'Contact', item: canonicalUrl('/contact') },
+          { '@type': 'ListItem', position: 7, name: 'Newsletter', item: canonicalUrl('/newsletter') },
         ],
       },
 

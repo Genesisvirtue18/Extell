@@ -83,7 +83,7 @@ function PartnerPage({ partnerSlug = '' }) {
         description={description}
         heroImage="/assets/homebg.jpg"
         actions={selectedPartner ? (
-          <Link href="/partner" className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur">
+          <Link href="/extell-partners" className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur">
             <ArrowLeft size={16} /> Back to partners
           </Link>
         ) : null}
@@ -176,7 +176,7 @@ function PartnerPage({ partnerSlug = '' }) {
                           </div>
                         </div>
                         <div className="px-5 pb-5">
-                          <Link href={`/partner/${partner.slug}`} aria-label={`View ${partner.companyName || partner.displayName}`} className="flex min-h-11 w-full items-center justify-center rounded-full bg-gradient-to-r from-[#ed102b] to-[#a00b28] px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-red-900/20 transition hover:brightness-95 focus:outline-none focus:ring-2 focus:ring-[#ed2125] focus:ring-offset-2">
+                          <Link href={`/extell-partners/${partner.slug}`} aria-label={`View ${partner.companyName || partner.displayName}`} className="flex min-h-11 w-full items-center justify-center rounded-full bg-gradient-to-r from-[#ed102b] to-[#a00b28] px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-red-900/20 transition hover:brightness-95 focus:outline-none focus:ring-2 focus:ring-[#ed2125] focus:ring-offset-2">
                             View company
                           </Link>
                         </div>

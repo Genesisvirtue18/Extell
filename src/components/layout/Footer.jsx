@@ -10,6 +10,7 @@ const logoWhite = '/assets/logo.png';
 
 const companyLinks = [
   { label: 'About', href: '/about' },
+  { label: 'Partners', href: '/extell-partners' },
   { label: 'Solutions', href: '/solutions' },
   { label: 'Support', href: '/support' },
   { label: 'UPS Calculator', href: '/ups-calculator' },

@@ -75,7 +75,7 @@ function PartnerDetailPage({ partnerSlug = '' }) {
         description={partner ? 'Your trusted partner for global business growth.' : error || 'Partner information is unavailable.'}
         heroImage="/assets/homebg.jpg"
         actions={(
-          <Link href="/partner" className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-black/20 px-5 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/15">
+          <Link href="/extell-partners" className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-black/20 px-5 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/15">
             <ArrowLeft size={16} /> Back to Partners
           </Link>
         )}
