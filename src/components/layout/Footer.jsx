@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Linkedin, Mail, Phone, ChevronsUp } from 'lucide-react';
+import { Mail, Phone, ChevronsUp } from 'lucide-react';
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from 'react-icons/fa';
 import { categories } from '../../data/siteData';
 
 const logoWhite = '/assets/logo.png';
@@ -95,14 +96,30 @@ export default function Footer() {
               >
                 Get a Quote
               </Link>
-              <div style={{ marginTop: '1.2rem' }}>
+              <div style={{ marginTop: '1.2rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
                 <a
                   href="https://www.linkedin.com/company/extellsystems/?viewAsMember=true"
                   target="_blank" rel="noopener noreferrer"
                   aria-label="ExTell on LinkedIn"
-                  style={{ color: MUTED, display: 'inline-block', transition: 'opacity 0.15s' }}
+                  style={{ color: MUTED, display: 'inline-flex', transition: 'opacity 0.15s' }}
                 >
-                  <Linkedin size={18} />
+                  <FaLinkedinIn size={18} aria-hidden="true" />
+                </a>
+                <a
+                  href="https://www.instagram.com/extell.systems/"
+                  target="_blank" rel="noopener noreferrer"
+                  aria-label="ExTell on Instagram"
+                  style={{ color: MUTED, display: 'inline-flex', transition: 'opacity 0.15s' }}
+                >
+                  <FaInstagram size={18} aria-hidden="true" />
+                </a>
+                <a
+                  href="https://www.facebook.com/extell.systems?locale=es_LA#"
+                  target="_blank" rel="noopener noreferrer"
+                  aria-label="ExTell on Facebook"
+                  style={{ color: MUTED, display: 'inline-flex', transition: 'opacity 0.15s' }}
+                >
+                  <FaFacebookF size={18} aria-hidden="true" />
                 </a>
               </div>
             </div>
