@@ -32,6 +32,17 @@ const BG = '#08080a';
 const RED = '#ed2125';
 const MUTED = 'rgba(255,255,255,0.6)';
 const FAINT = 'rgba(255,255,255,0.08)';
+const socialLinkStyle = {
+  width: 42,
+  height: 42,
+  borderRadius: '50%',
+  background: 'rgba(237,33,37,0.1)',
+  color: RED,
+  display: 'inline-flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  transition: 'transform 0.15s, background 0.15s',
+};
 
 export default function Footer() {
   const [activeTab, setActiveTab] = useState('us');
@@ -101,25 +112,25 @@ export default function Footer() {
                   href="https://www.linkedin.com/company/extellsystems/?viewAsMember=true"
                   target="_blank" rel="noopener noreferrer"
                   aria-label="ExTell on LinkedIn"
-                  style={{ color: MUTED, display: 'inline-flex', transition: 'opacity 0.15s' }}
+                  style={socialLinkStyle}
                 >
-                  <FaLinkedinIn size={18} aria-hidden="true" />
+                  <FaLinkedinIn size={20} aria-hidden="true" />
                 </a>
                 <a
                   href="https://www.instagram.com/extell.systems/"
                   target="_blank" rel="noopener noreferrer"
                   aria-label="ExTell on Instagram"
-                  style={{ color: MUTED, display: 'inline-flex', transition: 'opacity 0.15s' }}
+                  style={socialLinkStyle}
                 >
-                  <FaInstagram size={18} aria-hidden="true" />
+                  <FaInstagram size={20} aria-hidden="true" />
                 </a>
                 <a
                   href="https://www.facebook.com/extell.systems?locale=es_LA#"
                   target="_blank" rel="noopener noreferrer"
                   aria-label="ExTell on Facebook"
-                  style={{ color: MUTED, display: 'inline-flex', transition: 'opacity 0.15s' }}
+                  style={socialLinkStyle}
                 >
-                  <FaFacebookF size={18} aria-hidden="true" />
+                  <FaFacebookF size={20} aria-hidden="true" />
                 </a>
               </div>
             </div>
